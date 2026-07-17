@@ -24,3 +24,30 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+
+.buyButton {
+  display: inline-flex;
+  align-items: center;
+  color: #fbfbfb;
+  background-color: #fe7e01;
+  border-radius: 5px;
+  border: 1px solid transparent;
+  padding: 0.5rem;
+  font-size: 1rem;
+  letter-spacing: 0.6px;
+}
+
+
+.coffeeImage {
+  height: 2vh;
+  box-shadow: none;
+  border: none;
+  vertical-align: middle;
+}
+
+.coffeeButtonText {
+  margin-left: 15px;
+  font-size: 0.8rem;
+  vertical-align: middle;
+}
